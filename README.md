@@ -13,8 +13,6 @@ The ABA assumes no responsibility for inaccuracies in the data schools report. T
 project, not admissions advice or a ranking. Application status, scholarship offers and
 deadlines on the Compare Schools page are invented samples and labeled that way.
 
-**Live app:** [(deployed app URL removed)]((deployed app URL removed)) (Streamlit Community Cloud, reading real ABA data from the `data` branch).
-
 **Overview video (30 seconds):** [docs/overview/overview.mp4](docs/overview/overview.mp4)
 
 ## Architecture
