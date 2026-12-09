@@ -6,7 +6,6 @@ architecture and `config.toml` for settings.
 
 ## Conventions
 - Run tests with `uv run pytest`. Python version is in `.python-version`.
-- Never write API keys or tokens into any file; keys live only in `.env` (see `.env.example`) and
-  GitHub/Streamlit secrets.
+- Keep secrets out of the repo; configuration goes in `.env` (see `.env.example`) and platform secrets.
 - Real ABA data is attributed and never edited by hand. Simulated data is always labeled as simulated.
 - Jev (classification expert) is not wired; the router falls back to Claude Haiku and logs why.
